@@ -13,7 +13,6 @@ Swagger: `http://localhost:8080/swagger-ui/index.html` · Salud: `http://localho
 
 - Java 17 o superior (el proyecto compila a Java 17)
 - Docker Desktop (opcional, para la base local)
-- AWS CLI v2 (para crear RDS)
 
 ## Correr en local
 
@@ -37,4 +36,4 @@ $env:DB_PASSWORD="<clave-de-ms_personas>"
 .\gradlew.bat test           # reporte de cobertura en build/reports/jacoco/test/html
 ```
 
-La explicación de qué se hizo y cómo crear RDS está en [docs/HU01-HU02.md](docs/HU01-HU02.md).
+La explicación de qué se hizo y la guía para crear RDS desde la consola están en [docs/HU01-HU02.md](docs/HU01-HU02.md).
