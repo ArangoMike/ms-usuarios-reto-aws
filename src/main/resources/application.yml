@@ -1,0 +1,32 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  application:
+    name: ms-usuarios-reto-aws
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/personas_db}
+    username: ${DB_USERNAME:ms_personas}
+    password: ${DB_PASSWORD:ms_personas_local}
+  jpa:
+    open-in-view: false
+    properties:
+      hibernate:
+        default_schema: ${DB_SCHEMA:personas}
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+    show-sql: ${JPA_SHOW_SQL:false}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      probes:
+        enabled: true
+
+app:
+  description: "Microservicio de personas para el reto AWS de Pragma"
+  version: "1.0.0"

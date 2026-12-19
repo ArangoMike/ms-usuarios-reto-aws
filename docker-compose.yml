@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: postgres:17
+    container_name: personas-postgres
+    environment:
+      POSTGRES_USER: admin_personas
+      POSTGRES_PASSWORD: admin_local
+      POSTGRES_DB: personas_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./db/local-init.sql:/docker-entrypoint-initdb.d/00-local-init.sql:ro
