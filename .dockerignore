@@ -1,0 +1,11 @@
+.git
+.gradle
+.idea
+.vscode
+build
+docs
+db
+*.md
+.env
+.env.*
+docker-compose.yml
