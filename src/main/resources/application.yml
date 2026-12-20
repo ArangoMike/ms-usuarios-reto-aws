@@ -4,6 +4,8 @@ server:
 spring:
   application:
     name: ms-usuarios-reto-aws
+  config:
+    import: optional:file:.env[.properties]
   datasource:
     url: ${DB_URL:jdbc:postgresql://localhost:5432/personas_db}
     username: ${DB_USERNAME:ms_personas}

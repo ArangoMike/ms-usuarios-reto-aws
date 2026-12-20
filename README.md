@@ -23,12 +23,7 @@ docker compose up -d          # PostgreSQL local con esquema, usuario y tabla ya
 
 ## Correr contra RDS
 
-```powershell
-$env:DB_URL="jdbc:postgresql://<endpoint-rds>:5432/personas_db"
-$env:DB_USERNAME="ms_personas"
-$env:DB_PASSWORD="<clave-de-ms_personas>"
-.\gradlew.bat bootRun
-```
+Copia `.env.example` como `.env` en la raiz del proyecto, llena el endpoint y la clave, y ejecuta `.\gradlew.bat bootRun`. El archivo `.env` esta en `.gitignore` y nunca se sube al repo.
 
 ## Pruebas
 
